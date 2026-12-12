@@ -1,0 +1,16 @@
+name: Roulette
+version: '1.0'
+main: ru.server.roulette.RoulettePlugin
+api-version: '1.21'
+depend: [LuckPerms]
+
+commands:
+  rulete:
+    description: Запуск рулетки
+    usage: /rulete <приз>
+    permission: roulette.admin
+
+permissions:
+  roulette.admin:
+    default: op
+    
