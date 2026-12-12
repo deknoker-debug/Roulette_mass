@@ -1,0 +1,23 @@
+
+animation:
+  steps: 50
+  start-interval-ticks: 2
+  end-interval-ticks: 12
+
+prizes:
+  - admin
+  - helper
+  - curator
+  - glow
+  - hydra
+  - downer
+  - owner
+  - cobra
+  - mladmin
+  - rabbit
+  - pegas
+  - dmoder
+  - dadmin
+  - god
+  - diablo
+  
